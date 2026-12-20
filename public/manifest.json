@@ -1,0 +1,24 @@
+{
+  "name": "Joaillerie by Inayah Yousuf",
+  "short_name": "Joaillerie",
+  "description": "Delicate Wire-Wrapped Jewellery made with passion.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0f241d",
+  "theme_color": "#0f241d",
+  "icons": [
+    {
+      "src": "https://jotform.com",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "https://jotform.com",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
